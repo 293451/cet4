@@ -1741,6 +1741,43 @@
         "physician",
         "dose"
       ]
+    },
+    "48": {
+      "date": "2026-11-29",
+      "unit": "Unit 7",
+      "range": "1411-1440",
+      "words": [
+        "bundle",
+        "restore",
+        "recover",
+        "heal",
+        "remedy",
+        "inject",
+        "subject",
+        "phenomenon",
+        "object",
+        "reject",
+        "project",
+        "eject",
+        "anticipate",
+        "participate",
+        "antique",
+        "donate",
+        "devote",
+        "dedicate",
+        "delicate",
+        "contribute",
+        "distribute",
+        "retribution",
+        "attribute",
+        "owe",
+        "combine",
+        "connect",
+        "conjunctjon",
+        "cohesion",
+        "joint",
+        "integrate"
+      ]
     }
   },
   "review_log": []
