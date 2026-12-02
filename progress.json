@@ -1852,6 +1852,43 @@
         "survey",
         "invest"
       ]
+    },
+    "51": {
+      "date": "2026-12-02",
+      "unit": "Unit 8",
+      "range": "1501-1530",
+      "words": [
+        "investigate",
+        "statistic",
+        "consent",
+        "resent",
+        "present",
+        "represent",
+        "representative",
+        "behalf",
+        "absent",
+        "punctual",
+        "postpone",
+        "postman",
+        "postage",
+        "postcard",
+        "delay",
+        "ascertain",
+        "certify",
+        "certificate",
+        "license",
+        "diploma",
+        "diplomat",
+        "embassy",
+        "pack",
+        "packet",
+        "parcel",
+        "wrap",
+        "towel",
+        "tower",
+        "veil",
+        "unveil"
+      ]
     }
   },
   "review_log": []
