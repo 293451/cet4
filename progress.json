@@ -2185,6 +2185,43 @@
         "absolute",
         "possibility"
       ]
+    },
+    "60": {
+      "date": "2026-12-11",
+      "unit": "Unit 9",
+      "range": "1771-1800",
+      "words": [
+        "impossible",
+        "probable",
+        "abstract",
+        "tractor",
+        "subtract",
+        "deduct",
+        "reduce",
+        "extract",
+        "attract",
+        "distract",
+        "contract",
+        "available",
+        "prevail",
+        "stiff",
+        "clumsy",
+        "flexible",
+        "reflect",
+        "elastic",
+        "plastic",
+        "permanent",
+        "eternal",
+        "double",
+        "duple",
+        "couple",
+        "single",
+        "singular",
+        "merely",
+        "sole",
+        "evaluate",
+        "valuable"
+      ]
     }
   },
   "review_log": []
